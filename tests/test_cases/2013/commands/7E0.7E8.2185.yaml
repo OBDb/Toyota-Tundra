@@ -1,0 +1,18 @@
+command_id: 7E0.7E8.2185
+test_cases:
+- expected_values:
+    TUNDRA_GEAR: 1
+    TUNDRA_TQC_LOCKUP: 0
+  response: '7E8056185010010'
+- expected_values:
+    TUNDRA_GEAR: 2
+    TUNDRA_TQC_LOCKUP: 0
+  response: '7E8056185020010'
+- expected_values:
+    TUNDRA_GEAR: 3
+    TUNDRA_TQC_LOCKUP: 0
+  response: '7E8056185030010'
+- expected_values:
+    TUNDRA_GEAR: 4
+    TUNDRA_TQC_LOCKUP: 0
+  response: '7E8056185040010'

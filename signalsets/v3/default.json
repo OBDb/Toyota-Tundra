@@ -560,7 +560,7 @@
     {"id": "TUNDRA_STOP_LIGHT_SW",    "path": "Lights",  "fmt": {          "len": 1, "max": 1, "unit": "offon" }, "name": "Stop light"},
     {"id": "TUNDRA_PARKING_BRAKE_SW", "path": "Control", "fmt": {"bix": 1, "len": 1, "max": 1, "unit": "offon" }, "name": "Parking brake"}
   ]},
-{ "hdr": "7B0", "rax": "7B8", "cmd": {"21": "21"}, "freq": 0.2, "filter": { "to": 2021, "from": 2028 }, "dbgfilter": { "to": 2006, "years": [2009, 2013] },
+{ "hdr": "7B0", "rax": "7B8", "cmd": {"21": "21"}, "freq": 0.2, "filter": { "to": 2021, "from": 2028 }, "dbgfilter": { "to": 2006, "years": [2009] },
   "signals": [
     {"id": "TUNDRA_VSS", "path": "Movement", "fmt": { "len": 8, "max": 323.85, "mul": 1.35, "unit": "kilometersPerHour" }, "name": "Vehicle speed", "suggestedMetric": "speed", "description": "Current vehicle speed."}
   ]},
@@ -727,11 +727,11 @@
   "signals": [
     {"id": "TUNDRA_BAT_V", "path": "Battery", "fmt": { "len": 8, "max": 25.5, "div": 10, "unit": "volts" }, "name": "Battery voltage"}
   ]},
-{ "hdr": "7C0", "rax": "7C8", "cmd": {"21": "21"}, "freq": 0.25, "filter": { "to": 2021, "from": 2028 }, "dbgfilter": { "to": 2006, "years": [2009, 2012, 2013, 2016] },
+{ "hdr": "7C0", "rax": "7C8", "cmd": {"21": "21"}, "freq": 0.25, "filter": { "to": 2021, "from": 2028 }, "dbgfilter": { "to": 2006, "years": [2009, 2012, 2016] },
   "signals": [
     {"id": "TUNDRA_VSS_7C0", "path": "Movement", "fmt": { "len": 8, "max": 255, "unit": "kilometersPerHour" }, "name": "Speed", "suggestedMetric": "speed"}
   ]},
-{ "hdr": "7C0", "rax": "7C8", "cmd": {"21": "23"}, "freq": 5, "filter": { "to": 2021, "from": 2028 }, "dbgfilter": { "to": 2006, "years": [2009, 2012, 2013, 2016] },
+{ "hdr": "7C0", "rax": "7C8", "cmd": {"21": "23"}, "freq": 5, "filter": { "to": 2021, "from": 2028 }, "dbgfilter": { "to": 2006, "years": [2009, 2012, 2016] },
   "signals": [
     {"id": "TUNDRA_ECT_7C0", "path": "Engine", "fmt": { "len": 8, "max": 127.5, "div": 2, "unit": "celsius" }, "name": "Engine coolant temperature", "suggestedMetric": "engineCoolantTemperature"}
   ]},
@@ -757,7 +757,7 @@
     {"id": "TUNDRA_SEAT_BELT_BEEP_PASSENGER", "path": "Seatbelts", "fmt": {"bix": 1, "len": 1, "max": 1, "unit": "offon" }, "name": "Seat belt beep, passenger"},
     {"id": "TUNDRA_SEAT_BELT_BEEP_REMINDER",  "path": "Seatbelts", "fmt": {"bix": 2, "len": 1, "max": 1, "unit": "offon" }, "name": "Seat belt beep, reminder"}
   ]},
-{ "hdr": "7C0", "rax": "7C8", "cmd": {"21": "AC"}, "freq": 1, "dbgfilter": { "to": 2017, "from": 2019 },
+{ "hdr": "7C0", "rax": "7C8", "cmd": {"21": "AC"}, "freq": 1, "dbgfilter": { "to": 2012, "years": [2014, 2015, 2016, 2017], "from": 2019 },
   "signals": [
     {"id": "TUNDRA_REVERSE_BEEP", "path": "Seatbelts", "fmt": {"bix": 1, "len": 1, "max": 1, "unit": "onoff" }, "name": "Reverse beep"}
   ]},
@@ -769,7 +769,7 @@
   "signals": [
     {"id": "TUNDRA_FUEL_LEVEL", "path": "Fuel", "fmt": { "len": 16, "max": 655.35, "div": 100, "nullmax": 655.35, "unit": "liters" }, "name": "Fuel level", "suggestedMetric": "fuelTankLevel"}
   ]},
-{ "hdr": "7C4", "rax": "7CC", "cmd": {"21": "21"}, "freq": 5, "dbgfilter": { "to": 2013, "years": [2016, 2017, 2018, 2019], "from": 2022 },
+{ "hdr": "7C4", "rax": "7CC", "cmd": {"21": "21"}, "freq": 5, "dbgfilter": { "to": 2012, "years": [2016, 2017, 2018, 2019], "from": 2022 },
   "signals": [
     {"id": "TUNDRA_CABIN_T", "path": "Climate", "fmt": { "len": 8, "max": 57.25, "min": -6.5, "mul": 63.75, "div": 255, "add": -6.5, "unit": "celsius" }, "name": "Cabin temperature"}
   ]},
@@ -1172,7 +1172,7 @@
   "signals": [
     {"id": "TUNDRA_O2S11_V", "path": "Engine", "fmt": { "len": 8, "max": 1.27, "mul": 0.0049960784, "unit": "volts" }, "name": "Oxygen sensor voltage, bank 1 sensor 1"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"21": "21"}, "freq": 1, "dbgfilter": { "to": 2004, "years": [2009, 2013], "from": 2018 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"21": "21"}, "freq": 1, "dbgfilter": { "to": 2004, "years": [2009], "from": 2018 },
   "signals": [
     {"id": "TUNDRA_CC_S", "path": "Cruise control", "fmt": {"bix": 8, "len": 8, "max": 255, "unit": "kilometersPerHour" }, "name": "Cruise control speed"}
   ]},
@@ -1355,7 +1355,7 @@
     {"id": "TUNDRA_RPM_CYL_4",      "path": "Movement", "fmt": {"bix": 48, "len": 16, "max": 51199, "mul": 25, "div": 32, "nullmax": 51199, "unit": "rpm" }, "name": "Engine speed of cylinder 4"},
     {"id": "TUNDRA_AV_RPM_ALL_CYL", "path": "Movement", "fmt": {"bix": 64, "len": 16, "max": 51199, "mul": 25, "div": 32, "nullmax": 51199, "unit": "rpm" }, "name": "Average engine speed of all cylinders", "suggestedMetric": "engineSpeed"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"21": "81"}, "freq": 0.25, "dbgfilter": { "to": 2013, "years": [2015, 2016, 2017, 2018], "from": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"21": "81"}, "freq": 0.25, "dbgfilter": { "to": 2012, "years": [2015, 2016, 2017, 2018], "from": 2022 },
   "signals": [
     {"id": "TUNDRA_SPD_NT",      "path": "Engine",  "fmt": {           "len": 8,  "max": 12750, "mul": 50,               "unit": "rpm"   }, "name": "Turbine speed"},
     {"id": "TUNDRA_NT_SENS_V",   "path": "Battery", "fmt": {"bix": 8,  "len": 16, "max": 4.999,            "div": 13107, "unit": "volts" }, "name": "Turbine speed sensor voltage"},
@@ -1363,23 +1363,23 @@
     {"id": "TUNDRA_SPD_NOUT",    "path": "Engine",  "fmt": {"bix": 32, "len": 8,  "max": 12750, "mul": 50,               "unit": "rpm"   }, "name": "Output shaft speed"},
     {"id": "TUNDRA_NOUT_SENS_V", "path": "Battery", "fmt": {"bix": 40, "len": 16, "max": 4.999,            "div": 13107, "unit": "volts" }, "name": "Output speed sensor voltage"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"21": "82"}, "freq": 1, "dbgfilter": { "to": 2009, "years": [2013], "from": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"21": "82"}, "freq": 1, "dbgfilter": { "to": 2009, "from": 2022 },
   "signals": [
     {"id": "TUNDRA_ATF_PAN_T", "path": "Transmission", "fmt": {           "len": 16, "max": 215, "min": -40, "div": 256, "add": -40, "unit": "celsius" }, "name": "Transmission temperature, pan",              "suggestedMetric": "transmissionFluidTemperature"},
     {"id": "TUNDRA_ATF_TQC_T", "path": "Transmission", "fmt": {"bix": 16, "len": 16, "max": 215, "min": -40, "div": 256, "add": -40, "unit": "celsius" }, "name": "Transmission temperature, torque converter", "suggestedMetric": "transmissionFluidTemperature"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"21": "83"}, "freq": 3600, "dbgfilter": { "to": 2013, "years": [2015, 2016, 2017, 2018], "from": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"21": "83"}, "freq": 3600, "dbgfilter": { "to": 2012, "years": [2015, 2016, 2017, 2018], "from": 2022 },
   "signals": [
     {"id": "TUNDRA_TRANS_OIL_PRESS",    "path": "Transmission", "fmt": {"bix": 1, "len": 1,  "max": 1,                             "unit": "scalar" }, "name": "Transmission oil pressure calibration, complete"},
     {"id": "TUNDRA_G_SENS_CALIBRATION", "path": "Engine",       "fmt": {"bix": 2, "len": 1,  "max": 1,                             "unit": "scalar" }, "name": "G sensor calibration, complete"},
     {"id": "TUNDRA_G_SENS_LEARNING",    "path": "Engine",       "fmt": {"bix": 8, "len": 16, "max": 79.998, "mul": 5, "div": 4096, "unit": "volts"  }, "name": "G sensor learning value"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"21": "85"}, "freq": 0.4, "dbgfilter": { "to": 2009, "years": [2013], "from": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"21": "85"}, "freq": 0.4, "dbgfilter": { "to": 2009, "from": 2022 },
   "signals": [
     {"id": "TUNDRA_GEAR",       "path": "Transmission", "fmt": {          "len": 8, "max": 20, "unit": "scalar" }, "name": "Gear",                     "suggestedMetric": "gear"},
     {"id": "TUNDRA_TQC_LOCKUP", "path": "Transmission", "fmt": {"bix": 8, "len": 1, "max": 1,  "unit": "offon"  }, "name": "Torque converter lock-up", "description": "Engages a clutch inside the torque converter to create a direct connection between the engine and transmission, reducing slippage and improving efficiency."}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"21": "B2"}, "freq": 1, "dbgfilter": { "to": 2013, "years": [2015, 2016, 2017, 2018], "from": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"21": "B2"}, "freq": 1, "dbgfilter": { "to": 2012, "years": [2015, 2016, 2017, 2018], "from": 2022 },
   "signals": [
     {"id": "TUNDRA_KNOCK_ADJUST",   "path": "Engine", "fmt": {           "len": 16, "max": 1984, "min": -64, "mul": 2048, "div": 65535, "add": -64, "unit": "degrees" }, "name": "Knock adjust"},
     {"id": "TUNDRA_KNOCK_FEEDBACK", "path": "Engine", "fmt": {"bix": 16, "len": 16, "max": 1984, "min": -64, "mul": 2048, "div": 65535, "add": -64, "unit": "degrees" }, "name": "Knock feedback"}
@@ -1426,7 +1426,7 @@
   "signals": [
     {"id": "TUNDRA_CODES_INCLUDE", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Codes, include history"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"21": "E3"}, "freq": 1, "dbgfilter": { "to": 2013, "years": [2015, 2016, 2017, 2018], "from": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"21": "E3"}, "freq": 1, "dbgfilter": { "to": 2012, "years": [2015, 2016, 2017, 2018], "from": 2022 },
   "signals": [
     {"id": "TUNDRA_CHECK_MODE_ON",        "path": "Engine", "fmt": {           "len": 1, "max": 1, "unit": "scalar" }, "name": "Check mode on"},
     {"id": "TUNDRA_SPD_TEST_RESULT",      "path": "Engine", "fmt": {"bix": 2,  "len": 1, "max": 1, "unit": "scalar" }, "name": "Vehicle speed sensor test result, incomplete"},
@@ -1457,7 +1457,7 @@
     {"id": "TUNDRA_FUEL_INJ_TIM", "path": "Fuel",   "fmt": {           "len": 8, "max": 32.64, "mul": 16, "div": 125, "unit": "milliseconds" }, "name": "Fuel injection timing"},
     {"id": "TUNDRA_INJ_WIDTH",    "path": "Engine", "fmt": {"bix": 16, "len": 8, "max": 32.64, "mul": 16, "div": 125, "unit": "milliseconds" }, "name": "Injector pulse width"}
   ]},
-{ "hdr": "7E1", "rax": "7E9", "dbg": true, "cmd": {"21": "82"}, "freq": 5,
+{ "hdr": "7E1", "rax": "7E9", "cmd": {"21": "82"}, "freq": 5, "dbgfilter": { "to": 2012, "from": 2014 },
   "signals": [
     {"id": "TUNDRA_ATF_T_V_10_7E1", "path": "Transmission", "fmt": {           "len": 16, "max": 215.996, "min": -40, "div": 256, "add": -40, "unit": "celsius" }, "name": "Transmission fluid temperature, variant 10"},
     {"id": "TUNDRA_ATF_T_V_11",     "path": "Transmission", "fmt": {"bix": 16, "len": 16, "max": 215.996, "min": -40, "div": 256, "add": -40, "unit": "celsius" }, "name": "Transmission fluid temperature, variant 11"}
