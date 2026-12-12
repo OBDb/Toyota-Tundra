@@ -11,4 +11,4 @@ test_cases:
   response: '7E80761210400008000'
 - expected_values:
     TUNDRA_CC_S: 0
-  response: '7E80761212600008000'
+  response: 7E80761213F00008000
