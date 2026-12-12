@@ -26,6 +26,14 @@ test_cases:
     7582A21020400000000
 - expected_values:
     TUNDRA_TID_1: FR
+    TUNDRA_TID_2: FL
+    TUNDRA_TID_3: RL
+    TUNDRA_TID_4: RR
+  response: |-
+    7582A10086220210201
+    7582A21030400000000
+- expected_values:
+    TUNDRA_TID_1: FR
     TUNDRA_TID_2: RL
     TUNDRA_TID_3: RR
     TUNDRA_TID_4: FL
