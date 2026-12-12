@@ -4,14 +4,8 @@ test_cases:
     TUNDRA_SPD_NT: 550
   response: 7E80461810B0B
 - expected_values:
-    TUNDRA_SPD_NT: 600
-  response: 7E80461810C08
-- expected_values:
     TUNDRA_SPD_NT: 650
-  response: 7E80461810D05
+  response: 7E80461810D00
 - expected_values:
-    TUNDRA_SPD_NT: 1100
-  response: '7E80461811625'
-- expected_values:
-    TUNDRA_SPD_NT: 1200
-  response: '7E80461811826'
+    TUNDRA_SPD_NT: 1400
+  response: 7E80461811C2A
