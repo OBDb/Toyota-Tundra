@@ -50,3 +50,9 @@ test_cases:
     TUNDRA_STEER_ANGLE: -32.1
     TUNDRA_YAW_RATE: 0
   response: 7B8076147FF00807EBF
+- expected_values:
+    TUNDRA_LAT_G: -0.02
+    TUNDRA_LNG_G: 0
+    TUNDRA_STEER_ANGLE: 299.8
+    TUNDRA_YAW_RATE: 0
+  response: 7B8076147FF00808BB6
